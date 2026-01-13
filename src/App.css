@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+  background-color: yellow;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+.clock-container {
+  background: green;
+  padding: 40px 60px;
+  border-radius: 20px;
+
+  text-align: center;
+  min-width: 320px;
+
+}
+
+
+.digital-clock {
+  font-size: 3rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+  transition: color 0.3s ease;
+}
+
+
+.ampm {
+  font-size: 1rem;
+  color: #ffdd57;
+  vertical-align: super;
+}
+
+
+.select-color {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background-color: #948992;
+  color: #192f91;
+  cursor: pointer; 
+    transition: all 0.2s ease;
+}
+
+.select-color:hover {
+  background-color: pink;
+}
+
+
+.time-display {
+  margin-top: 20px;
+  font-size: 1.5rem;
+  color: #ffffff;
+ 
+}
+
+.showtext{
+  background-color: black;
+  border-radius: 10px;
+}
+.currenttime{
+
+    background-color: lightseagreen;
+  border-radius: 10px;
+  width: 300px;
+  height: 50px;
+}
+
+
+ 
+ 
+  
